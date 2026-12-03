@@ -28,13 +28,14 @@
       ],
       "readyStates": [true, true],
       "baskets": ["magenta", "blue"],
-      "hasEnded": false,
+      "hasEnded": true,
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
       "runs": [
         {"startTime": 1796321154797, "endTime": 1796321158293},
-        {"startTime": 1796321204470, "endTime": 1796321252822}
+        {"startTime": 1796321204470, "endTime": 1796321252822},
+        {"startTime": 1796321291182, "endTime": 1796321299382}
       ]
     }
   ],
