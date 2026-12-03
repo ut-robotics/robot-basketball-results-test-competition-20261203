@@ -24,15 +24,15 @@
       {"id": "munakivi", "name": "Munakivi"}
     ],
     "roundCount": 3,
-    "gameIDs": [1, 2, 3, 4, 5, 6],
+    "gameIDs": [1, 2, 3, 4, 5, 6, 7, 8, 9],
     "byes": [],
     "robotStartingBaskets": {
-      "optimus-crime": ["blue", "magenta"],
-      "bender": ["magenta", "blue"],
-      "kerr-kriisa": ["blue", "magenta"],
-      "rim-reaper": ["magenta", "blue"],
-      "coughing-baby": ["blue", "magenta"],
-      "munakivi": ["magenta", "blue"]
+      "optimus-crime": ["blue", "magenta", "blue"],
+      "bender": ["magenta", "blue", "magenta"],
+      "kerr-kriisa": ["blue", "magenta", "blue"],
+      "rim-reaper": ["magenta", "blue", "magenta"],
+      "coughing-baby": ["blue", "magenta", "blue"],
+      "munakivi": ["magenta", "blue", "magenta"]
     },
     "hasEnded": false
   }

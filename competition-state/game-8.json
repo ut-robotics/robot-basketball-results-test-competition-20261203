@@ -1,0 +1,36 @@
+{
+  "id": 8,
+  "robots": [
+    {"id": "munakivi", "name": "Munakivi"},
+    {"id": "kerr-kriisa", "name": "Kerr Kriisa"}
+  ],
+  "startingBaskets": ["magenta", "blue"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [0.45, -0.1],
+    [-0.45, 0.1],
+    [0.69, 0.98],
+    [-0.69, -0.98],
+    [-0.35, -1.02],
+    [0.35, 1.02],
+    [1.86, 0.95],
+    [-1.86, -0.95],
+    [0.09, -0.34],
+    [-0.09, 0.34]
+  ]
+}
