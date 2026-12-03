@@ -9,7 +9,14 @@
   "hasEnded": false,
   "rounds": [
     {
-      "scores": [[], []],
+      "scores": [
+        [
+          {"time": 1796321217328, "isValid": true},
+          {"time": 1796321224207, "isValid": true},
+          {"time": 1796321230734, "isValid": true}
+        ],
+        []
+      ],
       "fouls": [[], [{"time": 1796321166997, "isValid": true}]],
       "readyStates": [true, true],
       "baskets": ["magenta", "blue"],
