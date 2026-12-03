@@ -30,7 +30,14 @@
       "runs": [{"startTime": 1796318169640, "endTime": 1796318229711}]
     },
     {
-      "scores": [[], [{"time": 1796318686925, "isValid": true}]],
+      "scores": [
+        [],
+        [
+          {"time": 1796318686925, "isValid": true},
+          {"time": 1796318792990, "isValid": true},
+          {"time": 1796318801097, "isValid": true}
+        ]
+      ],
       "fouls": [[], [{"time": 1796318699381, "isValid": true}]],
       "readyStates": [true, true],
       "baskets": ["magenta", "blue"],
