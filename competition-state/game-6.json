@@ -37,7 +37,8 @@
           {"time": 1796321921080, "isValid": true},
           {"time": 1796321925252, "isValid": true},
           {"time": 1796321937134, "isValid": true},
-          {"time": 1796321943674, "isValid": true}
+          {"time": 1796321943674, "isValid": true},
+          {"time": 1796321981517, "isValid": true}
         ],
         [
           {"time": 1796321922473, "isValid": true},
@@ -51,7 +52,10 @@
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
-      "runs": [{"startTime": 1796321910477, "endTime": 1796321942670}]
+      "runs": [
+        {"startTime": 1796321910477, "endTime": 1796321942670},
+        {"startTime": 1796321976141, "endTime": null}
+      ]
     }
   ],
   "ballPlacement": [
