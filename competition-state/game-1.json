@@ -9,7 +9,16 @@
   "hasEnded": false,
   "rounds": [
     {
-      "scores": [[], [{"time": 1796318179707, "isValid": true}]],
+      "scores": [
+        [{"time": 1796318197879, "isValid": true}],
+        [
+          {"time": 1796318179707, "isValid": true},
+          {"time": 1796318184661, "isValid": true},
+          {"time": 1796318188645, "isValid": true},
+          {"time": 1796318202365, "isValid": true},
+          {"time": 1796318210726, "isValid": true}
+        ]
+      ],
       "fouls": [[], []],
       "readyStates": [true, true],
       "baskets": ["blue", "magenta"],
@@ -30,4 +39,7 @@
     [-0.53, -1.17],
     [-0.78, 1.13],
     [0.78, -1.13],
-  
+    [-0.85, -0.77],
+    [0.85, 0.77]
+  ]
+}
