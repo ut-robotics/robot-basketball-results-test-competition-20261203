@@ -225,17 +225,29 @@
             "runs": [{"startTime": 1796319682167, "endTime": 1796319742189}]
           },
           {
-            "scores": [[{"time": 1796319831677, "isValid": true}], []],
+            "scores": [
+              [
+                {"time": 1796319831677, "isValid": true},
+                {"time": 1796319856669, "isValid": false},
+                {"time": 1796319871613, "isValid": true},
+                {"time": 1796319877662, "isValid": true}
+              ],
+              [
+                {"time": 1796319851078, "isValid": true},
+                {"time": 1796319854312, "isValid": true},
+                {"time": 1796319861667, "isValid": true}
+              ]
+            ],
             "fouls": [[], []],
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 14144,
+            "duration": 60007,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": [{"startTime": 1796319817535, "endTime": null}]
+            "runs": [{"startTime": 1796319817535, "endTime": 1796319877542}]
           }
         ],
         "status": {
@@ -356,17 +368,29 @@
         "runs": [{"startTime": 1796319682167, "endTime": 1796319742189}]
       },
       {
-        "scores": [[{"time": 1796319831677, "isValid": true}], []],
+        "scores": [
+          [
+            {"time": 1796319831677, "isValid": true},
+            {"time": 1796319856669, "isValid": false},
+            {"time": 1796319871613, "isValid": true},
+            {"time": 1796319877662, "isValid": true}
+          ],
+          [
+            {"time": 1796319851078, "isValid": true},
+            {"time": 1796319854312, "isValid": true},
+            {"time": 1796319861667, "isValid": true}
+          ]
+        ],
         "fouls": [[], []],
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 14144,
+        "duration": 60007,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1796319817535, "endTime": null}]
+        "runs": [{"startTime": 1796319817535, "endTime": 1796319877542}]
       }
     ],
     "status": {
