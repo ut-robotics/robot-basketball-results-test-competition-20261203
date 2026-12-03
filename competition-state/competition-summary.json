@@ -256,7 +256,11 @@
                 {"time": 1796320116675, "isValid": true},
                 {"time": 1796320173312, "isValid": true}
               ],
-              []
+              [
+                {"time": 1796320224417, "isValid": true},
+                {"time": 1796320232299, "isValid": true},
+                {"time": 1796320241788, "isValid": true}
+              ]
             ],
             "fouls": [
               [
@@ -267,16 +271,16 @@
             ],
             "readyStates": [true, true],
             "baskets": ["blue", "magenta"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 29153,
+            "duration": 60007,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
               {"startTime": 1796320100655, "endTime": 1796320119342},
               {"startTime": 1796320164751, "endTime": 1796320175214},
-              {"startTime": 1796320213542, "endTime": null}
+              {"startTime": 1796320213542, "endTime": 1796320244399}
             ]
           }
         ],
@@ -429,7 +433,11 @@
             {"time": 1796320116675, "isValid": true},
             {"time": 1796320173312, "isValid": true}
           ],
-          []
+          [
+            {"time": 1796320224417, "isValid": true},
+            {"time": 1796320232299, "isValid": true},
+            {"time": 1796320241788, "isValid": true}
+          ]
         ],
         "fouls": [
           [
@@ -440,16 +448,16 @@
         ],
         "readyStates": [true, true],
         "baskets": ["blue", "magenta"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 29153,
+        "duration": 60007,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [
           {"startTime": 1796320100655, "endTime": 1796320119342},
           {"startTime": 1796320164751, "endTime": 1796320175214},
-          {"startTime": 1796320213542, "endTime": null}
+          {"startTime": 1796320213542, "endTime": 1796320244399}
         ]
       }
     ],
