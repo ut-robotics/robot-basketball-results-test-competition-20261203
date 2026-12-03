@@ -206,7 +206,10 @@
         "rounds": [
           {
             "scores": [
-              [{"time": 1796319705910, "isValid": true}],
+              [
+                {"time": 1796319705910, "isValid": true},
+                {"time": 1796319724737, "isValid": true}
+              ],
               [{"time": 1796319701460, "isValid": true}]
             ],
             "fouls": [[], []],
@@ -215,7 +218,7 @@
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 23745,
+            "duration": 42572,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [{"startTime": 1796319682167, "endTime": null}]
@@ -320,7 +323,10 @@
     "rounds": [
       {
         "scores": [
-          [{"time": 1796319705910, "isValid": true}],
+          [
+            {"time": 1796319705910, "isValid": true},
+            {"time": 1796319724737, "isValid": true}
+          ],
           [{"time": 1796319701460, "isValid": true}]
         ],
         "fouls": [[], []],
@@ -329,7 +335,7 @@
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 23745,
+        "duration": 42573,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [{"startTime": 1796319682167, "endTime": null}]

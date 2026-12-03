@@ -10,7 +10,10 @@
   "rounds": [
     {
       "scores": [
-        [{"time": 1796319705910, "isValid": true}],
+        [
+          {"time": 1796319705910, "isValid": true},
+          {"time": 1796319724737, "isValid": true}
+        ],
         [{"time": 1796319701460, "isValid": true}]
       ],
       "fouls": [[], []],
