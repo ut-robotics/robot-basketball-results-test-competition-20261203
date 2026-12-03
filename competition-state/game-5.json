@@ -1,0 +1,36 @@
+{
+  "id": 5,
+  "robots": [
+    {"id": "coughing-baby", "name": "Coughing Baby"},
+    {"id": "rim-reaper", "name": "Rim Reaper"}
+  ],
+  "startingBaskets": ["magenta", "blue"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [-1.35, 0.44],
+    [1.35, -0.44],
+    [1.77, -1.29],
+    [-1.77, 1.29],
+    [1.14, -0.61],
+    [-1.14, 0.61],
+    [1.87, 0.38],
+    [-1.87, -0.38],
+    [-1.62, 0.56],
+    [1.62, -0.56]
+  ]
+}
