@@ -120,7 +120,7 @@
               [{"time": 1796319040398, "isValid": true}],
               [{"time": 1796319018079, "isValid": true}]
             ],
-            "fouls": [[], []],
+            "fouls": [[{"time": 1796319070458, "isValid": true}], []],
             "readyStates": [true, true],
             "baskets": ["blue", "magenta"],
             "hasEnded": false,
@@ -277,7 +277,7 @@
           [{"time": 1796319040398, "isValid": true}],
           [{"time": 1796319018079, "isValid": true}]
         ],
-        "fouls": [[], []],
+        "fouls": [[{"time": 1796319070458, "isValid": true}], []],
         "readyStates": [true, true],
         "baskets": ["blue", "magenta"],
         "hasEnded": false,
