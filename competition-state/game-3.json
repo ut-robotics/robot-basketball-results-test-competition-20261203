@@ -21,10 +21,21 @@
       "readyStates": [true, true],
       "baskets": ["blue", "magenta"],
       "hasEnded": true,
+      "isConfirmed": true,
+      "confirmTime": 1796319756565,
+      "roundMaxLength": 60000,
+      "runs": [{"startTime": 1796319682167, "endTime": 1796319742189}]
+    },
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
-      "runs": [{"startTime": 1796319682167, "endTime": 1796319742189}]
+      "runs": []
     }
   ],
   "ballPlacement": [
