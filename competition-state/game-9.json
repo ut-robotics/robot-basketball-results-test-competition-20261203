@@ -59,7 +59,7 @@
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
-      "runs": [{"startTime": 1796323327188, "endTime": null}]
+      "runs": [{"startTime": 1796323327188, "endTime": 1796323376484}]
     }
   ],
   "ballPlacement": [
