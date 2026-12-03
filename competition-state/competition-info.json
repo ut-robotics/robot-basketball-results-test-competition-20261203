@@ -9,5 +9,31 @@
     {"id": "optimus-crime", "name": "Optimus Crime"},
     {"id": "rim-reaper", "name": "Rim Reaper"}
   ],
-  "tournament": null
+  "tournament": {
+    "swissEnabled": true,
+    "numberOfSwissRounds": 3,
+    "doubleEliminationEnabled": false
+  },
+  "swissSystemTournament": {
+    "robots": [
+      {"id": "optimus-crime", "name": "Optimus Crime"},
+      {"id": "bender", "name": "Bender"},
+      {"id": "kerr-kriisa", "name": "Kerr Kriisa"},
+      {"id": "rim-reaper", "name": "Rim Reaper"},
+      {"id": "coughing-baby", "name": "Coughing Baby"},
+      {"id": "munakivi", "name": "Munakivi"}
+    ],
+    "roundCount": 3,
+    "gameIDs": [1, 2, 3],
+    "byes": [],
+    "robotStartingBaskets": {
+      "optimus-crime": ["blue"],
+      "bender": ["magenta"],
+      "kerr-kriisa": ["blue"],
+      "rim-reaper": ["magenta"],
+      "coughing-baby": ["blue"],
+      "munakivi": ["magenta"]
+    },
+    "hasEnded": false
+  }
 }
