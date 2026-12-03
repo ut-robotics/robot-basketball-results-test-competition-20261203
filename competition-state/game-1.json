@@ -41,13 +41,13 @@
       "fouls": [[], [{"time": 1796318699381, "isValid": true}]],
       "readyStates": [true, true],
       "baskets": ["magenta", "blue"],
-      "hasEnded": false,
+      "hasEnded": true,
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
       "runs": [
         {"startTime": 1796318676184, "endTime": 1796318691279},
-        {"startTime": 1796318779735, "endTime": null}
+        {"startTime": 1796318779735, "endTime": 1796318824749}
       ]
     }
   ],
