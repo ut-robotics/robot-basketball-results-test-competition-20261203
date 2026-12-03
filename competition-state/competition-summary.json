@@ -596,7 +596,7 @@
         ],
         "startingBaskets": ["blue", "magenta"],
         "isTieAllowed": true,
-        "hasEnded": false,
+        "hasEnded": true,
         "rounds": [
           {
             "scores": [
@@ -639,11 +639,11 @@
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
             "hasEnded": true,
-            "isConfirmed": false,
-            "confirmTime": null,
+            "isConfirmed": true,
+            "confirmTime": 1796322514026,
             "duration": 60059,
             "timeLimit": 60000,
-            "winnerIndex": -1,
+            "winnerIndex": 0,
             "runs": [
               {"startTime": 1796322356822, "endTime": 1796322398765},
               {"startTime": 1796322429222, "endTime": 1796322443325},
@@ -652,9 +652,13 @@
           }
         ],
         "status": {
-          "result": "unknown",
-          "indexCounts": {"0": 1, "1": 0, "-1": 0},
-          "completedRoundCount": 1
+          "result": "won",
+          "indexCounts": {"0": 2, "1": 0, "-1": 0},
+          "completedRoundCount": 2,
+          "winner": {"id": "optimus-crime", "name": "Optimus Crime"},
+          "roundWinCount": 2,
+          "roundLossCount": 0,
+          "roundTieCount": 0
         },
         "ballPlacement": [
           [0, 0],
@@ -761,7 +765,7 @@
     "robotScores": [
       {
         "robot": {"id": "bender", "name": "Bender"},
-        "tieBreakScore": 5,
+        "tieBreakScore": 7.833333333333333,
         "rank": 1,
         "score": 10,
         "gameScores": [10, 10, {"min": 0, "max": 10, "completedRoundCount": 0}],
@@ -770,7 +774,7 @@
       },
       {
         "robot": {"id": "coughing-baby", "name": "Coughing Baby"},
-        "tieBreakScore": 6.5,
+        "tieBreakScore": 6,
         "rank": 2,
         "score": 8.5,
         "gameScores": [7, 10, {"min": 0, "max": 10, "completedRoundCount": 0}],
@@ -779,7 +783,7 @@
       },
       {
         "robot": {"id": "munakivi", "name": "Munakivi"},
-        "tieBreakScore": 10,
+        "tieBreakScore": 12.833333333333332,
         "rank": 3,
         "score": 5,
         "gameScores": [3, 7, {"min": 0, "max": 10, "completedRoundCount": 0}],
@@ -787,31 +791,31 @@
         "finishedGamesCount": 2
       },
       {
-        "robot": {"id": "kerr-kriisa", "name": "Kerr Kriisa"},
-        "tieBreakScore": 11.5,
+        "robot": {"id": "optimus-crime", "name": "Optimus Crime"},
+        "tieBreakScore": 16,
         "rank": 4,
+        "score": 4.333333333333333,
+        "gameScores": [0, 3, 10],
+        "totalScore": 13,
+        "finishedGamesCount": 3
+      },
+      {
+        "robot": {"id": "kerr-kriisa", "name": "Kerr Kriisa"},
+        "tieBreakScore": 11,
+        "rank": 5,
         "score": 3.5,
         "gameScores": [7, 0, {"min": 0, "max": 10, "completedRoundCount": 0}],
         "totalScore": 7,
         "finishedGamesCount": 2
       },
       {
-        "robot": {"id": "optimus-crime", "name": "Optimus Crime"},
-        "tieBreakScore": 15,
-        "rank": 5,
-        "score": 1.5,
-        "gameScores": [0, 3, {"min": 2, "max": 10, "completedRoundCount": 1}],
-        "totalScore": 3,
-        "finishedGamesCount": 2
-      },
-      {
         "robot": {"id": "rim-reaper", "name": "Rim Reaper"},
-        "tieBreakScore": 12,
+        "tieBreakScore": 16.333333333333332,
         "rank": 6,
-        "score": 1.5,
-        "gameScores": [3, 0, {"min": 0, "max": 8, "completedRoundCount": 1}],
+        "score": 1,
+        "gameScores": [3, 0, 0],
         "totalScore": 3,
-        "finishedGamesCount": 2
+        "finishedGamesCount": 3
       }
     ],
     "robotStartingBaskets": {
@@ -825,85 +829,46 @@
     "hasEnded": false
   },
   "activeGame": {
-    "id": 7,
+    "id": 8,
     "robots": [
-      {"id": "optimus-crime", "name": "Optimus Crime"},
-      {"id": "rim-reaper", "name": "Rim Reaper"}
+      {"id": "munakivi", "name": "Munakivi"},
+      {"id": "kerr-kriisa", "name": "Kerr Kriisa"}
     ],
-    "startingBaskets": ["blue", "magenta"],
+    "startingBaskets": ["magenta", "blue"],
     "isTieAllowed": true,
     "hasEnded": false,
     "rounds": [
       {
-        "scores": [
-          [
-            {"time": 1796322159150, "isValid": true},
-            {"time": 1796322225772, "isValid": true},
-            {"time": 1796322245027, "isValid": false}
-          ],
-          []
-        ],
-        "fouls": [[], [{"time": 1796322168442, "isValid": true}]],
-        "readyStates": [true, true],
-        "baskets": ["blue", "magenta"],
-        "hasEnded": true,
-        "isConfirmed": true,
-        "confirmTime": 1796322254468,
-        "duration": 60004,
-        "timeLimit": 60000,
-        "winnerIndex": 0,
-        "runs": [
-          {"startTime": 1796322133613, "endTime": 1796322163142},
-          {"startTime": 1796322213757, "endTime": 1796322244232}
-        ]
-      },
-      {
-        "scores": [
-          [
-            {"time": 1796322373045, "isValid": true},
-            {"time": 1796322391627, "isValid": true}
-          ],
-          [{"time": 1796322369150, "isValid": true}]
-        ],
-        "fouls": [
-          [
-            {"time": 1796322403141, "isValid": true},
-            {"time": 1796322448241, "isValid": true}
-          ],
-          []
-        ],
-        "readyStates": [true, true],
+        "scores": [[], []],
+        "fouls": [[], []],
+        "readyStates": [false, false],
         "baskets": ["magenta", "blue"],
-        "hasEnded": true,
+        "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 60059,
+        "duration": 0,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [
-          {"startTime": 1796322356822, "endTime": 1796322398765},
-          {"startTime": 1796322429222, "endTime": 1796322443325},
-          {"startTime": 1796322469589, "endTime": 1796322473602}
-        ]
+        "runs": []
       }
     ],
     "status": {
       "result": "unknown",
-      "indexCounts": {"0": 1, "1": 0, "-1": 0},
-      "completedRoundCount": 1
+      "indexCounts": {"0": 0, "1": 0, "-1": 0},
+      "completedRoundCount": 0
     },
     "ballPlacement": [
       [0, 0],
-      [2.03, 0.36],
-      [-2.03, -0.36],
-      [1.9, 0.88],
-      [-1.9, -0.88],
-      [-1.18, -0.47],
-      [1.18, 0.47],
-      [0.18, -0.94],
-      [-0.18, 0.94],
-      [0.95, -0.01],
-      [-0.95, 0.01]
+      [0.45, -0.1],
+      [-0.45, 0.1],
+      [0.69, 0.98],
+      [-0.69, -0.98],
+      [-0.35, -1.02],
+      [0.35, 1.02],
+      [1.86, 0.95],
+      [-1.86, -0.95],
+      [0.09, -0.34],
+      [-0.09, 0.34]
     ]
   }
 }
